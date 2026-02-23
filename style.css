@@ -13,3 +13,14 @@
     padding: 20px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
+.noticias {
+    display: flex;
+    text-align: center;
+    justify-content: space-around;
+    padding: 6px;
+}
+.noticia {
+    background-color: aliceblue;
+    color: white;
+    border: 4px rgb(0, 0, 0):
+}
