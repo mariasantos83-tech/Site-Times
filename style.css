@@ -1,0 +1,11 @@
+#escudo {
+    width: 100px;
+    height: 100px;
+} 
+#navbar {
+    background-color: rgb(114, 1, 1);
+    color: aliceblue;
+
+    display: flex;
+    justify-content: space-between;
+}
